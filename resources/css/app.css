@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * ==========================================================================
+ * Base Styling — Dark Mode untuk HTML & Body
+ * ==========================================================================
+ *
+ * Tailwind dark: prefix hanya berlaku di elemen yang memiliki class tersebut.
+ * <html> dan <body> perlu diatur manual agar background & teks dasar
+ * ikut berubah saat dark mode aktif.
+ *
+ * Warna menggunakan CSS variables PrimeVue (--p-surface-*)
+ * yang otomatis berubah nilainya saat class 'dark' ditambahkan ke <html>.
+ */
+
+/* Transisi halus saat toggle dark/light mode */
+html {
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Light mode: background putih, teks gelap */
+body {
+    background-color: var(--p-surface-50);
+    color: var(--p-surface-800);
+}
+
+/* Dark mode: background gelap, teks terang */
+html.dark body {
+    background-color: var(--p-surface-950);
+    color: var(--p-surface-100);
+}

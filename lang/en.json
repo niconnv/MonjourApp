@@ -1,0 +1,29 @@
+{
+    "_comment": "English language file — key is the source text, value is the translation. Laravel looks up __('...') calls here when locale is 'en'.",
+
+    "Registration successful.": "Registration successful.",
+    "Login successful.": "Login successful.",
+    "Invalid credentials.": "Invalid email or password.",
+    "Successfully logged out.": "Successfully logged out.",
+    "Token refreshed.": "Token refreshed.",
+    "Unauthenticated.": "Unauthenticated.",
+    "Token is invalid or has expired. Please login again.": "Token is invalid or has expired. Please login again.",
+    "Validation failed": "Validation failed",
+
+    "Profile updated successfully.": "Profile updated successfully.",
+    "Avatar uploaded successfully.": "Avatar uploaded successfully.",
+    "Avatar deleted successfully.": "Avatar deleted successfully.",
+    "You don't have an avatar yet.": "You don't have an avatar yet.",
+    "Password changed successfully.": "Password changed successfully.",
+
+    "Widgets loaded successfully.": "Widgets loaded successfully.",
+    "Widgets updated successfully.": "Widgets updated successfully.",
+    "Widget type is not recognized.": "Widget type is not recognized.",
+
+    "Family not found.": "Family not found.",
+    "You are not part of any family.": "You are not part of any family.",
+    "Action not authorized.": "Action not authorized.",
+
+    "Resource not found.": "Resource not found.",
+    "Server error.": "Server error."
+}

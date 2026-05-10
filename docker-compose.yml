@@ -1,0 +1,67 @@
+# ==========================================================================
+# Docker Compose Production — MonjourApp
+# ==========================================================================
+# Compose ini hanya menjalankan project Laravel/Vue.
+# MySQL tidak dibuat di sini karena diasumsikan sudah ada di Docker VPS.
+#
+# Penting:
+# - Set DB_HOST di .env ke nama container MySQL yang sudah ada.
+# - Set DOCKER_NETWORK di .env ke nama network Docker milik container MySQL.
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: monjourapp:latest
+    container_name: monjourapp-app
+    restart: unless-stopped
+    env_file:
+      - .env
+    ports:
+      # Ubah APP_PORT di .env jika port 8080 sudah dipakai di VPS.
+      - "${APP_PORT:-8080}:8080"
+    volumes:
+      # .env tidak masuk image, tetapi di-mount dari host agar secret tetap di VPS.
+      - ./.env:/var/www/html/.env
+      # Storage dipersist di host agar upload dan log tidak hilang saat rebuild.
+      - ./storage:/var/www/html/storage
+    networks:
+      - monjour-network
+
+  queue:
+    image: monjourapp:latest
+    container_name: monjourapp-queue
+    restart: unless-stopped
+    depends_on:
+      - app
+    env_file:
+      - .env
+    command: ["php", "artisan", "queue:work", "--sleep=3", "--tries=3", "--timeout=90"]
+    volumes:
+      - ./.env:/var/www/html/.env
+      - ./storage:/var/www/html/storage
+    networks:
+      - monjour-network
+
+  scheduler:
+    image: monjourapp:latest
+    container_name: monjourapp-scheduler
+    restart: unless-stopped
+    depends_on:
+      - app
+    env_file:
+      - .env
+    command: ["sh", "-lc", "while true; do php artisan schedule:run --verbose --no-interaction; sleep 60; done"]
+    volumes:
+      - ./.env:/var/www/html/.env
+      - ./storage:/var/www/html/storage
+    networks:
+      - monjour-network
+
+networks:
+  monjour-network:
+    external: true
+    # Isi DOCKER_NETWORK di .env dengan nama network Docker yang sama dengan MySQL.
+    # Contoh: DOCKER_NETWORK=monjour-shared
+    name: ${DOCKER_NETWORK:-monjour-shared}

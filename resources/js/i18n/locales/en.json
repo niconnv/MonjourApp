@@ -1,0 +1,72 @@
+{
+    "common": {
+        "save": "Save",
+        "cancel": "Cancel",
+        "delete": "Delete",
+        "edit": "Edit",
+        "close": "Close",
+        "loading": "Loading...",
+        "success": "Success",
+        "error": "Error",
+        "yes": "Yes",
+        "no": "No",
+        "search": "Search",
+        "back": "Back",
+        "next": "Next",
+        "previous": "Previous"
+    },
+    "nav": {
+        "dashboard": "Dashboard",
+        "transactions": "Transactions",
+        "wallets": "Wallets",
+        "reports": "Reports",
+        "bills": "Bills",
+        "recurring": "Recurring",
+        "notifications": "Notifications",
+        "family": "Family",
+        "profile": "Profile",
+        "settings": "Settings",
+        "logout": "Logout"
+    },
+    "profile": {
+        "title": "Edit Profile",
+        "subtitle": "Update your account information",
+        "name": "Full Name",
+        "email": "Email",
+        "timezone": "Timezone",
+        "language": "Language",
+        "theme": "Display Theme",
+        "theme_light": "Light Mode",
+        "theme_dark": "Dark Mode",
+        "save_changes": "Save Changes",
+        "profile_updated": "Profile updated successfully.",
+        "profile_update_failed": "Failed to update profile.",
+        "avatar_uploaded": "Profile picture updated successfully.",
+        "avatar_upload_failed": "Failed to upload photo.",
+        "avatar_deleted": "Profile picture deleted successfully.",
+        "avatar_delete_failed": "Failed to delete photo.",
+        "avatar_delete_tooltip": "Delete profile picture"
+    },
+    "password": {
+        "title": "Change Password",
+        "subtitle": "Keep your account secure",
+        "current": "Current Password",
+        "current_placeholder": "Enter your current password",
+        "new": "New Password",
+        "new_placeholder": "Minimum 8 characters",
+        "confirm": "Confirm New Password",
+        "confirm_placeholder": "Repeat new password",
+        "change_button": "Change Password",
+        "changed": "Password changed successfully.",
+        "change_failed": "Failed to change password.",
+        "current_required": "Current password is required",
+        "new_required": "New password is required",
+        "min_length": "Password must be at least 8 characters",
+        "confirmation_mismatch": "Password confirmation does not match"
+    },
+    "role": {
+        "admin": "Admin",
+        "member": "Member",
+        "viewer": "Viewer"
+    }
+}

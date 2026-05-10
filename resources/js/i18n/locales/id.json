@@ -1,0 +1,72 @@
+{
+    "common": {
+        "save": "Simpan",
+        "cancel": "Batal",
+        "delete": "Hapus",
+        "edit": "Edit",
+        "close": "Tutup",
+        "loading": "Memuat...",
+        "success": "Berhasil",
+        "error": "Gagal",
+        "yes": "Ya",
+        "no": "Tidak",
+        "search": "Cari",
+        "back": "Kembali",
+        "next": "Selanjutnya",
+        "previous": "Sebelumnya"
+    },
+    "nav": {
+        "dashboard": "Dashboard",
+        "transactions": "Transaksi",
+        "wallets": "Dompet",
+        "reports": "Laporan",
+        "bills": "Tagihan",
+        "recurring": "Berulang",
+        "notifications": "Notifikasi",
+        "family": "Keluarga",
+        "profile": "Profil",
+        "settings": "Pengaturan",
+        "logout": "Keluar"
+    },
+    "profile": {
+        "title": "Edit Profil",
+        "subtitle": "Perbarui informasi akun kamu",
+        "name": "Nama Lengkap",
+        "email": "Email",
+        "timezone": "Timezone",
+        "language": "Bahasa",
+        "theme": "Tema Tampilan",
+        "theme_light": "Light Mode",
+        "theme_dark": "Dark Mode",
+        "save_changes": "Simpan Perubahan",
+        "profile_updated": "Profil berhasil diperbarui.",
+        "profile_update_failed": "Gagal memperbarui profil.",
+        "avatar_uploaded": "Foto profil berhasil diperbarui.",
+        "avatar_upload_failed": "Gagal mengupload foto.",
+        "avatar_deleted": "Foto profil berhasil dihapus.",
+        "avatar_delete_failed": "Gagal menghapus foto.",
+        "avatar_delete_tooltip": "Hapus foto profil"
+    },
+    "password": {
+        "title": "Ubah Password",
+        "subtitle": "Pastikan akun kamu tetap aman",
+        "current": "Password Saat Ini",
+        "current_placeholder": "Masukkan password saat ini",
+        "new": "Password Baru",
+        "new_placeholder": "Minimal 8 karakter",
+        "confirm": "Konfirmasi Password Baru",
+        "confirm_placeholder": "Ulangi password baru",
+        "change_button": "Ubah Password",
+        "changed": "Password berhasil diubah.",
+        "change_failed": "Gagal mengubah password.",
+        "current_required": "Password saat ini wajib diisi",
+        "new_required": "Password baru wajib diisi",
+        "min_length": "Password minimal 8 karakter",
+        "confirmation_mismatch": "Konfirmasi password tidak cocok"
+    },
+    "role": {
+        "admin": "Admin",
+        "member": "Anggota",
+        "viewer": "Pengamat"
+    }
+}

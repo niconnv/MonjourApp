@@ -1,0 +1,47 @@
+# File rahasia environment tidak boleh masuk image Docker.
+.env
+.env.*
+!.env.example
+
+# Dependency akan di-install ulang di dalam proses build image.
+/vendor
+/node_modules
+
+# Folder Git dan konfigurasi editor lokal tidak dibutuhkan di image.
+.git
+.gitignore
+.gitattributes
+.github
+.vscode
+.idea
+.fleet
+.nova
+.zed
+.claude
+
+# File hasil build/generated lokal.
+/public/build
+/public/hot
+/public/storage
+/storage/logs/*
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/testing/*
+/storage/framework/views/*
+/bootstrap/cache/*.php
+
+# Database dan cache lokal.
+/database/*.sqlite*
+*.sqlite
+*.sqlite3
+.phpunit.result.cache
+
+# Catatan pembelajaran lokal.
+*.md
+*.md.*
+!README.md
+
+# File OS/editor.
+.DS_Store
+Thumbs.db
+*.log

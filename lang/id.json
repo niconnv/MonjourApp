@@ -1,0 +1,29 @@
+{
+    "_comment": "File bahasa Indonesia — key di sini adalah teks sumber (bahasa Inggris), value adalah terjemahannya. Laravel akan mencari key yang dipanggil via __('...') di file ini.",
+
+    "Registration successful.": "Registrasi berhasil.",
+    "Login successful.": "Login berhasil.",
+    "Invalid credentials.": "Email atau password salah.",
+    "Successfully logged out.": "Berhasil logout.",
+    "Token refreshed.": "Token berhasil diperbarui.",
+    "Unauthenticated.": "Belum terautentikasi.",
+    "Token is invalid or has expired. Please login again.": "Token tidak valid atau sudah kadaluarsa. Silakan login ulang.",
+    "Validation failed": "Validasi gagal",
+
+    "Profile updated successfully.": "Profil berhasil diperbarui.",
+    "Avatar uploaded successfully.": "Avatar berhasil diupload.",
+    "Avatar deleted successfully.": "Avatar berhasil dihapus.",
+    "You don't have an avatar yet.": "Kamu belum memiliki avatar.",
+    "Password changed successfully.": "Password berhasil diubah.",
+
+    "Widgets loaded successfully.": "Widget berhasil dimuat.",
+    "Widgets updated successfully.": "Widget berhasil diperbarui.",
+    "Widget type is not recognized.": "Tipe widget tidak dikenali.",
+
+    "Family not found.": "Keluarga tidak ditemukan.",
+    "You are not part of any family.": "Kamu belum bergabung dengan keluarga.",
+    "Action not authorized.": "Aksi tidak diizinkan.",
+
+    "Resource not found.": "Data tidak ditemukan.",
+    "Server error.": "Terjadi kesalahan pada server."
+}
